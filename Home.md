@@ -5,5 +5,7 @@
 ### Archive directory layout:
 **Archives**
 > **-2020**
-> > <MMMyyyy>.csv_  (Stores data by day.  A single line for each day of the month.)
-> > <_MMddyyyy>.csv_ (Stores data by individual updates.  Update frequency is configurable by user.  A single line for each update event.)
+> > [MMMyyyy].csv  (Stores data by a single line for each day of the month.)
+
+> > [MMddyyyy].csv (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
+
