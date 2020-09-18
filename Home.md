@@ -9,3 +9,7 @@
 
 > > [MMddyyyy].csv (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
 
+
+Main Screen:
+
+Options Screen:
