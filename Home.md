@@ -4,14 +4,16 @@
 
 ### Directory layout:
 **Archives**
-> **-2020**
-> > [MMMyyyy].csv  (Stores data by a single line for each day of the month.)
+> **2020**
+> > _[MMMyyyy].csv_  (Stores data by a single line for each day of the month.)
 
-> > [MMddyyyy].csv (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
+> > _[MMddyyyy].csv_ (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
+
 **Images**
-> **-Records**
 
-> > records[Mdyyyy].png (Snapshot of Records tab is stored every night at midnight)
+> **Records**
+
+> > _records[Mdyyyy].png_ (Snapshot of Records tab is stored every night at midnight)
 
 
 Main Screen:
