@@ -43,3 +43,6 @@ There are four (4) countdown timers located on the status bar at the bottom of t
 ## Options Screen:
 
 <img width="394" alt="wbda_options_scrn" src="https://user-images.githubusercontent.com/1663602/93617574-2477b880-f9a4-11ea-9260-92afd0bfa79e.png">
+
+See [Setup Information](https://github.com/dmaidon/WeatherBridgeDataArchive/wiki/Setup-Information) page for instructions on options.
+
