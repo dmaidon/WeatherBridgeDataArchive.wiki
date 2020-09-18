@@ -5,15 +5,24 @@
 ### Directory layout:
 **Archives**
 > **2020**
-> > _[MMMyyyy].csv_  (Stores data by a single line for each day of the month.)
+> > _[MMMyyyy].csv_   (Stores data by a single line for each day of the month.)
 
-> > _[MMddyyyy].csv_ (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
+> > _[MMddyyyy].csv_  (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
 
 **Images**
 
 > **Records**
 
-> > _records[Mdyyyy].png_ (Snapshot of Records tab is stored every night at midnight)
+> > _records[Mdyyyy].png_  (Snapshot of Records tab is stored every night at midnight)
+
+**Logs**
+
+> >_ wbda_[Mdyy]-[timesrun]_.log  (A separate log file is saved for each time the program is run.)
+
+**$tmp**
+
+> > _amb-[Mdyy].json_   (The data file for the Ambient Weather download.)
+
 
 
 Main Screen:
