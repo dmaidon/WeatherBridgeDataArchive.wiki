@@ -9,6 +9,8 @@
 
 > > _[MMddyyyy].csv_  (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line is written for each update event.)
 
+<img width="634" alt="wbda_daily_csv" src="https://user-images.githubusercontent.com/1663602/93624843-f5b30f80-f9ae-11ea-824a-4c13144375c1.png">
+
 **Images**
 
 > **Records**
