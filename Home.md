@@ -29,6 +29,16 @@
 
 <img width="593" alt="wbda_main_scrn" src="https://user-images.githubusercontent.com/1663602/93617438-f85c3780-f9a3-11ea-93f2-c056436f8ae9.png">
 
+There are four (4) countdown timers located on the status bar at the bottom of the form.
+
+> 1. Archive update
+
+> 2. Records update
+
+> 3. Ambient Weather update
+
+> 4. Weatherbridge update
+
 
 ## Options Screen:
 
