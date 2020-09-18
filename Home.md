@@ -9,7 +9,7 @@
 
 > > [MMddyyyy].csv (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
 **Images**
-> **Records**
+> **-Records**
 
 > > records[Mdyyyy].png (Snapshot of Records tab is stored every night at midnight)
 
