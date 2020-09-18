@@ -7,7 +7,7 @@
 > **2020**
 > > _[MMMyyyy].csv_   (Stores data by a single line for each day of the month.)
 
-> > _[MMddyyyy].csv_  (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line for each update event.)
+> > _[MMddyyyy].csv_  (Stores data by individual updates by day.  Update frequency is configurable by user.  A single line is written for each update event.)
 
 **Images**
 
