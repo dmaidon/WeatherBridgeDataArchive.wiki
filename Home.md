@@ -1,4 +1,4 @@
-# Welcome to the WeatherBridgeDataArchive wiki!
+# WeatherBridge Data Archiver
 
 ## Allows users to archive their Weatherbridge/Meteobridge data.  Data is written to .CSV files which can be read in Microsoft Excel or a text reader.
 
